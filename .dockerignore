@@ -1,0 +1,17 @@
+runtime/
+__pycache__/
+.git/
+.gitignore
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.log
+docker-*.txt
+README.md
+README.txt
+brief.txt
+API.txt
+Проверки.txt
+AGENTS.md

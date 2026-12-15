@@ -1,0 +1,12 @@
+services:
+  portal:
+    build: .
+    image: local/training-portal:latest
+    container_name: training-portal
+    ports:
+      - "127.0.0.1:8776:8775"
+    volumes:
+      - ./runtime:/app/runtime
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
